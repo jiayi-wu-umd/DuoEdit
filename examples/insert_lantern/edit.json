@@ -1,0 +1,15 @@
+{
+  "source": "source.mp4",
+  "boxes": [
+    "boxes/0.json"
+  ],
+  "references": [
+    "refs/0.png"
+  ],
+  "reference_masks": [
+    "refs/0_mask.png"
+  ],
+  "prompt": "The lantern sits stationary on the grass among scattered autumn leaves, its flame glowing steadily with a gentle flicker, remaining upright and undisturbed between the neighboring cone-shaped objects throughout the clip. The lantern casts a strong warm orange-amber glow that radiates outward onto the surrounding grass, turning the previously cool-toned green blades into a warm golden-brown hue in a circular pool of light. The warm light also spills onto the adjacent cone-shaped objects, tinting the green one with an orange-amber gradient along its near edge and warming the yellow one further into deep orange tones. The grass directly beneath and around the lantern's base appears significantly brighter and warmer compared to the uniformly dark, cool-toned grass in the clean background. The lantern occludes a patch of grass and several fallen leaves that are visible in the background-only frames.",
+  "seed": 67,
+  "color_seed": 1259
+}

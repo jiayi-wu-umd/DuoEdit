@@ -1,0 +1,7 @@
+{
+  "source": "source.mp4",
+  "mask": [
+    "masks/0"
+  ],
+  "seed": 47
+}

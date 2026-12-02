@@ -1,0 +1,22 @@
+{
+  "source": "source.mp4",
+  "mask": [
+    "masks/0",
+    "masks/1"
+  ],
+  "boxes": [
+    "boxes/0.json",
+    "boxes/1.json"
+  ],
+  "references": [
+    "refs/0.png",
+    "refs/1.png"
+  ],
+  "reference_masks": [
+    "refs/0_mask.png",
+    "refs/1_mask.png"
+  ],
+  "prompt": "The potted herb plant sits stationary on the wooden table near the glass bowl, remaining completely still throughout the clip with no movement or interaction with the surrounding scene activity. The plant partially occludes a small area of the wooden table surface that is fully visible in the clean background. A subtle contact shadow appears beneath the pot where it rests on the table, consistent with the overhead lighting of the scene. Replace the marked object with red ceramic baking dish, keeping the same position, size, and motion as the marked region, with shadows and reflections consistent with the scene. Remove the highlighted object and all of its effects — shadows, reflections, glow, and colour cast — and restore the clean background behind it.",
+  "seed": 136,
+  "color_seed": 1328
+}

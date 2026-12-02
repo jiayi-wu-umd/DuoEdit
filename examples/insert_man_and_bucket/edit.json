@@ -1,0 +1,18 @@
+{
+  "source": "source.mp4",
+  "boxes": [
+    "boxes/0.json",
+    "boxes/1.json"
+  ],
+  "references": [
+    "refs/0.png",
+    "refs/1.png"
+  ],
+  "reference_masks": [
+    "refs/0_mask.png",
+    "refs/1_mask.png"
+  ],
+  "prompt": "The man stands at the kitchen counter beside the sink, speaking directly toward the camera with an animated, explanatory manner. His right hand rests flat on the lid of the red bucket throughout the clip, holding it steady, while his left hand gestures expressively — fingers spread open, palm facing outward — as if emphasizing points in a presentation or tutorial. His mouth opens and closes as he talks, and his gaze shifts between looking down at the red bucket and looking straight at the viewer. His posture is upright and slightly leaning toward the red bucket, and his head tilts subtly as he speaks. The red bucket sits stationary on the countertop near the sink with its lid on, serving as a prop the man references while talking. The man and red bucket occlude a large portion of the kitchen background, hiding most of the tile backsplash behind the sink area, the left sink basin, portions of the countertop, and parts of the upper cabinets. The red bucket partially blocks the view of the faucet and the countertop surface near the window. There is a subtle contact shadow beneath the red bucket where it rests on the dark countertop. The man's body also obscures the wall-mounted electrical outlets and some of the decorative trim between the cabinets and backsplash.",
+  "seed": 48,
+  "color_seed": 1240
+}
